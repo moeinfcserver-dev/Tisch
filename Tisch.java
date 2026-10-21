@@ -37,18 +37,18 @@ public class Tisch
         
     }
 
-    public void setMaterial(String neuMaterial)
+    public void setMaterial(String material)
     {
         this.material = material;
     }
-    public void setHoehe(int neuHoehe)
+    public void setHoehe(int hoehe)
     {
         this.hoehe = hoehe;
 
     }
-    public void setAusziehbar(boolean neuAusziehbar)
+    public void setAusziehbar(boolean ausziehbar)
     {
-        ausziehbar = neuAusziehbar;
+        this.ausziehbar = ausziehbar;
     }
 
     public String getMaterial()
@@ -63,7 +63,17 @@ public class Tisch
     {
         return ausziehbar;
     }
-        
-   
+    
+    public void printTisch()
+{
+    if (ausziehbar == true)
+    {
+        System.out.println("Tisch: " + material + " - " + hoehe + " cm - ausziehbar");
+    }
+    else
+    {
+        System.out.println("Tisch: " + material + " - " + hoehe + " cm - nicht ausziehbar");
+    }
+}
 
 }
