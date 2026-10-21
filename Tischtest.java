@@ -31,4 +31,22 @@ public void test_hoehe_zuhoch()
 
     assertEquals(20, tisch.getHoehe());
 }
+@Test
+public void test_hoehe_min()
+{
+    Tisch tisch;
+
+    tisch = new Tisch("Holz", 20, false);
+
+    assertEquals(20, tisch.getHoehe());
+}
+@Test
+public void test_hoehe_max()
+{
+    Tisch tisch;
+
+    tisch = new Tisch("Holz", 150, false);
+
+    assertEquals(150, tisch.getHoehe());
+}
 }
