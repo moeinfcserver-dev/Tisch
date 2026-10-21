@@ -43,9 +43,17 @@ public class Tisch
     }
     public void setHoehe(int hoehe)
     {
+        if ((hoehe >=20) && (hoehe <=150))
+        {
         this.hoehe = hoehe;
-
     }
+    else
+    {
+        System.out.println("Fehler: ungueltiger Hoehe!");
+        this.hoehe =20;
+    }
+}
+
     public void setAusziehbar(boolean ausziehbar)
     {
         this.ausziehbar = ausziehbar;
