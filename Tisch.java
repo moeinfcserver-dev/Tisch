@@ -83,5 +83,30 @@ public class Tisch
         System.out.println("Tisch: " + material + " - " + hoehe + " cm - nicht ausziehbar");
     }
 }
-
+public int berechne (int a, int b )
+{
+    int y;
+    y = 3*a + 5*b + 9;
+    return y;
+}
+public int berechne ( int x , int y , int z )
+{
+    int erg; 
+    erg = berechne(2, x) + 5*y*z - 5*x;
+    return erg;
+}
+public int brechne (int q, int w, int e, boolean a)
+{
+    int erg;
+    if (a == false )
+    {
+        erg = berechne(q, w) + berechne(q, w, e);
+    }
+    else
+    {
+        erg = berechne (q, q) + berechne (q, w, w);
+    }
+    return erg;
+    
+}
 }

@@ -2,7 +2,7 @@ import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Test;
 public class Tischtest
 {
-    @Test
+@Test
     public void test_hoehe_zu_gering()
     {
         Tisch tisch;
@@ -10,8 +10,7 @@ public class Tischtest
         tisch = new Tisch ("Holz", 10, false);
         assertEquals(20, tisch.getHoehe());
         
-    }
-    
+    }    
     @Test
 public void test_hoehe_ok()
 {
@@ -21,7 +20,6 @@ public void test_hoehe_ok()
 
     assertEquals(75, tisch.getHoehe());
 }
-
 @Test
 public void test_hoehe_zuhoch()
 {
@@ -48,5 +46,5 @@ public void test_hoehe_max()
     tisch = new Tisch("Holz", 150, false);
 
     assertEquals(150, tisch.getHoehe());
-}
+}  
 }
